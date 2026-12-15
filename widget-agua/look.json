@@ -1,0 +1,8 @@
+{"level": 3, "use": "personal", "core": "glasses of water drunk today vs goal of 8, add one, undo, week history", "asked": "", "theme": false, "build": "water",
+"things": ["glass of water", "water bottle with marks", "drops", "water level rising", "tap", "jug"],
+"ideas": [
+{"name": "Rising water", "body": "the whole ground fills from the bottom with blue water as glasses add up, white ink over deep blue", "holds": "water height = share of goal, big count on top", "detail": "no waves texture, flat fill", "own": true, "ground": "#E8F3FC #1673D1 #0B3F7A #0E1A26 #3D9BF0", "type": "rounded", "rows": "week bars in large", "fit": 5, "calm": false},
+{"name": "Glass row", "body": "8 small glass shapes in a row, filled ones blue, empty ones faint", "holds": "each glass is one of the goal", "detail": "no ice, no shine", "own": true, "ground": "#FFFFFF #1C7ED6 #D7E8F7 #101820 #4DA3F0", "type": "rounded", "rows": "none", "fit": 4, "calm": false},
+{"name": "Bottle marks", "body": "a tall capsule bottle at the side with hour marks, filled to the level", "holds": "fill = glasses, marks = goal steps", "detail": "no cap detail", "own": true, "ground": "#F2F8FD #0E6FBF #9CC8EE #0F1720 #5AAEF5", "type": "rounded", "rows": "none", "fit": 3, "calm": false},
+{"name": "Plain card", "body": "white card, big number in ink, thin blue progress bar", "holds": "number and bar", "detail": "no drawing", "own": false, "ground": "#FFFFFF #1C1C1E #1C7ED6 #000000", "type": "default", "rows": "none", "fit": 4, "calm": true}
+]}

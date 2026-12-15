@@ -1,0 +1,8 @@
+{"level": 3, "use": "personal", "core": "today's tasks with a tick on each row, count left, resets each day", "asked": "", "theme": false, "build": "groceries",
+"things": ["paper to-do note", "checkbox", "sticky note", "day planner page", "stamp DONE", "pencil tick"],
+"ideas": [
+{"name": "Day page", "body": "a planner page: big day number and weekday on top, tasks as rows with empty rings that fill green", "holds": "header = date and tasks left, rows = tasks", "detail": "no paper lines texture", "own": false, "ground": "#FFFFFF #1E7B34 #E6F4EA #111613 #3FBF63", "type": "rounded", "rows": "ring, task name, done strike", "fit": 5, "calm": false},
+{"name": "Sticky note", "body": "yellow sticky note ground with dark ink tasks", "holds": "rows = tasks", "detail": "no tape or fold", "own": false, "ground": "#FFE98A #2B2410 #C99A00 #1E1A0C", "type": "default", "rows": "box and name", "fit": 4, "calm": false},
+{"name": "Progress ring", "body": "a ring of done share at left, list at right", "holds": "ring = share done", "detail": "no labels on ring", "own": false, "ground": "#F4F1FF #5B3FD6 #DCD3FF #15121F #9C86FF", "type": "rounded", "rows": "check and name", "fit": 4, "calm": false},
+{"name": "Plain list", "body": "white card, ink names, one accent for checks", "holds": "count head and rows", "detail": "no decoration", "own": false, "ground": "#FFFFFF #1C1C1E #0A84FF #000000", "type": "default", "rows": "circle and name", "fit": 4, "calm": true}
+]}
